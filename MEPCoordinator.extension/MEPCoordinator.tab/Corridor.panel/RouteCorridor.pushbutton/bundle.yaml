@@ -1,0 +1,5 @@
+title: Route Corridor
+tooltip: >-
+  Pick the corridor centreline lines (first the one at the plant/riser end),
+  choose a typical section CSV, and place every service along the corridor
+  with elbows at the corner. Creates a check section on the first straight.

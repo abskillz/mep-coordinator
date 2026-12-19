@@ -1,0 +1,10 @@
+id,name,kind,system,type,width,height,offset,elevation,slope,priority
+SA,Supply air duct,duct,Supply Air,,900,400,100,3550,,2
+RA,Return air duct,duct,Return Air,,600,300,1100,3650,,2
+LV,LV cable tray,tray,,,400,100,1850,3850,,4
+ELV,ELV cable tray,tray,,,300,100,1950,3650,,4
+FA,Fire alarm conduit,conduit,,,50,,1880,3700,,5
+CHWF,CHW flow,pipe,Hydronic Supply,,150,,1250,3350,,3
+CHWR,CHW return,pipe,Hydronic Return,,150,,1500,3350,,3
+SPR,Sprinkler main,pipe,Fire Protection Wet,,100,,400,3050,,3
+DRN,Gravity drainage,pipe,Sanitary,,150,,800,3000,1:100,1
